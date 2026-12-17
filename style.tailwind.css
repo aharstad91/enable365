@@ -1245,6 +1245,10 @@ h1, h2, h3, h4, h5, h6 {
   max-width: 260px;
 }
 
+.max-w-\[700px\] {
+  max-width: 700px;
+}
+
 .max-w-\[720px\] {
   max-width: 720px;
 }
@@ -2013,6 +2017,11 @@ h1, h2, h3, h4, h5, h6 {
   text-align: right;
 }
 
+.\!text-3xl {
+  font-size: 1.875rem !important;
+  line-height: 2.25rem !important;
+}
+
 .text-2xl {
   font-size: 1.5rem;
   line-height: 2rem;
@@ -2074,6 +2083,10 @@ h1, h2, h3, h4, h5, h6 {
   line-height: 1rem;
 }
 
+.\!font-semibold {
+  font-weight: 600 !important;
+}
+
 .font-bold {
   font-weight: 700;
 }
@@ -2096,6 +2109,10 @@ h1, h2, h3, h4, h5, h6 {
 
 .italic {
   font-style: italic;
+}
+
+.\!leading-tight {
+  line-height: 1.25 !important;
 }
 
 .leading-\[2\.4rem\] {
@@ -2758,6 +2775,11 @@ h1, h2, h3, h4, h5, h6 {
     padding-bottom: 5rem;
   }
 
+  .sm\:\!text-4xl {
+    font-size: 2.25rem !important;
+    line-height: 2.5rem !important;
+  }
+
   .sm\:text-4xl {
     font-size: 2.25rem;
     line-height: 2.5rem;
@@ -2770,6 +2792,10 @@ h1, h2, h3, h4, h5, h6 {
   .sm\:text-xl {
     font-size: 1.25rem;
     line-height: 1.75rem;
+  }
+
+  .sm\:\!leading-tight {
+    line-height: 1.25 !important;
   }
 
   .sm\:leading-tight {
