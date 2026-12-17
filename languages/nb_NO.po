@@ -1,0 +1,17 @@
+# Norske oversettelser for tekstdomenet enable365.
+# Bygg .mo etter endring (se README i denne mappen).
+msgid ""
+msgstr ""
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: archive-blog.php
+msgid "Blog: smarter planning in Microsoft Teams"
+msgstr "Blogg: smartere planlegging i Microsoft Teams"
+
+#: archive-blog.php
+msgid "Tips, templates and lessons on annual planning, meetings, holiday planning and hybrid work, for managers, HR and teams working in Microsoft 365."
+msgstr "Tips, maler og erfaringer om årshjul, møter, ferieplanlegging og hybridarbeid, for ledere, HR og team som jobber i Microsoft 365."

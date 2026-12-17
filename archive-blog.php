@@ -47,8 +47,9 @@ get_header();
   <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
     
     <!-- Section Header -->
-    <div class="flex items-center justify-between mb-8">
-      <h2 class="text-2xl font-semibold text-slate-900">Alle blogginnlegg</h2>
+    <div class="mb-10">
+      <h1 class="!text-3xl !leading-tight sm:!text-4xl sm:!leading-tight !font-semibold text-slate-900"><?php esc_html_e( 'Blog: smarter planning in Microsoft Teams', 'enable365' ); ?></h1>
+      <p class="mt-4 max-w-[700px] text-lg leading-relaxed text-slate-600"><?php esc_html_e( 'Tips, templates and lessons on annual planning, meetings, holiday planning and hybrid work, for managers, HR and teams working in Microsoft 365.', 'enable365' ); ?></p>
     </div>
 
     <?php if (have_posts()): ?>

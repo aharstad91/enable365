@@ -295,6 +295,8 @@ add_action('init', function(){					//Kjør stuff når WP er startet opp
 
 	function theme_slug_setup() {
    add_theme_support( 'title-tag' );
+   // Oversettelser for tekstdomenet enable365 (languages/nb_NO.mo osv.). WPML String Translation kan overstyre dem.
+   load_theme_textdomain( 'enable365', get_template_directory() . '/languages' );
 }
 add_action( 'after_setup_theme', 'theme_slug_setup' );
 
